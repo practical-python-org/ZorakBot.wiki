@@ -1,5 +1,3 @@
-Welcome to the ZorakBot wiki!
-
 
 Begin your journey...
 
